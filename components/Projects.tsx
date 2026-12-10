@@ -1,7 +1,7 @@
 const projects = [
   {
     name: "You & I",
-    url: "https://youandi.parvsharma.in",
+    url: "https://youandi.parvsharma.com",
     github: "https://github.com/Parvsharma04/him-her",
     tags: ["Next.js", "NestJS", "WebSockets", "Prisma", "PostgreSQL"],
     description:
@@ -25,7 +25,7 @@ const projects = [
   },
   {
     name: "sys-d",
-    url: "https://sys.parvsharma.in",
+    url: "https://sys.parvsharma.com",
     github: "https://github.com/Parvsharma04/primitive-concepts",
     tags: ["Algorithms", "Visualization", "Low-level"],
     description:
