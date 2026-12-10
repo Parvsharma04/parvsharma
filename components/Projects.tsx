@@ -1,7 +1,7 @@
 const projects = [
   {
     name: "You & I",
-    url: "https://youandi.parvsharma.com",
+    url: "https://you-i.parvsharma.com",
     github: "https://github.com/Parvsharma04/him-her",
     tags: ["Next.js", "NestJS", "WebSockets", "Prisma", "PostgreSQL"],
     description:
