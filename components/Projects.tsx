@@ -1,5 +1,12 @@
 const projects = [
   {
+    name: "Exhibit-a",
+    url: "https://exhibit-a.parvsharma.com",
+    github: "https://github.com/Parvsharma04/exhibit-a",
+    tags: ["Tauri", "React", "Python", "FastAPI", "LanceDB", "RAG"],
+    description: "A local-first RAG desktop app for Linux. Point it at folders of documents and images, then ask questions in plain language. Answers stream from the AI provider you choose (Anthropic, OpenAI or Gemini) and cite the exact passages they used.",
+  },
+  {
     name: "RantOn",
     url: "https://ranton.parvsharma.com",
     github: "https://github.com/Parvsharma04/RantOn",
