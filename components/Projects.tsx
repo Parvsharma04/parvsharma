@@ -1,5 +1,13 @@
 const projects = [
   {
+    name: "RantOn",
+    url: "https://ranton.parvsharma.com",
+    github: "https://github.com/Parvsharma04/RantOn",
+    tags: ["Next.js", "Express.js", "PostgreSQL", "Prisma", "Social Platform"],
+    description:
+      "A discussion platform where users freely post rants, like and comment on discussions.",
+  },
+  {
     name: "FYI Track",
     url: "https://fyitrack.parvsharma.com",
     github: "https://github.com/Parvsharma04/fyitrack",
