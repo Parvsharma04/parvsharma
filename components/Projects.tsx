@@ -1,5 +1,13 @@
 const projects = [
   {
+    name: "FYI Track",
+    url: "https://fyitrack.parvsharma.com",
+    github: "https://github.com/Parvsharma04/fyitrack",
+    tags: ["HTML", "PWA", "Local Storage", "Minimal"],
+    description:
+      "A tactile finance mapper and net worth projector. Draw how your cash moves from income to wallet, spends, debt, savings, and investments, then see where your wealth compounds month by month for up to 20 years. Built with just HTML, keeps data on device, and features an inspired UI/UX.",
+  },
+  {
     name: "You & I",
     url: "https://you-i.parvsharma.com",
     github: "https://github.com/Parvsharma04/him-her",
@@ -16,20 +24,36 @@ const projects = [
       "A developer-first utility hub with 38 essential tools — JSON formatter, JWT decoder, regex tester, cURL converter, and more. Fast, minimal, and offline-capable.",
   },
   {
-    name: "TaskBounty",
-    url: "https://taskbounty.in",
-    github: "https://github.com/Parvsharma04/TaskBounty",
-    tags: ["Web3", "Docker", "CI/CD", "PostgreSQL"],
-    description:
-      "Decentralized platform for client reviews and secure crypto micropayments. Dockerized with efficient CI/CD pipelines.",
-  },
-  {
     name: "sys-d",
     url: "https://sys.parvsharma.com",
     github: "https://github.com/Parvsharma04/primitive-concepts",
     tags: ["Algorithms", "Visualization", "Low-level"],
     description:
       "A low-level implementation of some algorithms and a visualizer for them.",
+  },
+  {
+    name: "2048",
+    url: "https://2048-ps.vercel.app",
+    github: "https://github.com/Parvsharma04/2048",
+    tags: ["Vanilla JS", "Games"],
+    description:
+      "A classic 2048 puzzle game built with vanilla JavaScript, featuring smooth animations and responsive controls.",
+  },
+  {
+    name: "FlappyDuck",
+    url: "https://flappyduck-ps.vercel.app",
+    github: "https://github.com/Parvsharma04/flappyduck",
+    tags: ["Vanilla JS", "Canvas"],
+    description:
+      "A fun, JavaScript-based version of the classic Flappy Bird game! Built to showcase core JavaScript skills in animation and game mechanics.",
+  },
+  {
+    name: "TaskBounty",
+    url: "https://taskbounty.in",
+    github: "https://github.com/Parvsharma04/TaskBounty",
+    tags: ["Web3", "Docker", "CI/CD", "PostgreSQL"],
+    description:
+      "Decentralized platform for client reviews and secure crypto micropayments. Dockerized with efficient CI/CD pipelines.",
   },
   {
     name: "CodeEasy",
@@ -54,22 +78,6 @@ const projects = [
     tags: ["React", "Weather API", "Minimal ui"],
     description:
       "A minimalistic weather app providing today’s forecast at a glance! Designed to quickly show current weather details in a clean format.",
-  },
-  {
-    name: "2048",
-    url: "https://2048-ps.vercel.app",
-    github: "https://github.com/Parvsharma04/2048",
-    tags: ["Vanilla JS", "Games"],
-    description:
-      "A classic 2048 puzzle game built with vanilla JavaScript, featuring smooth animations and responsive controls.",
-  },
-  {
-    name: "FlappyDuck",
-    url: "https://flappyduck-ps.vercel.app",
-    github: "https://github.com/Parvsharma04/flappyduck",
-    tags: ["Vanilla JS", "Canvas"],
-    description:
-      "A fun, JavaScript-based version of the classic Flappy Bird game! Built to showcase core JavaScript skills in animation and game mechanics.",
   },
 ];
 
